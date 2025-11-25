@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-950: #06070d;
+  --color-surface-900: #0b0d18;
+  --color-surface-800: #141726;
+  --color-surface-700: #1d2234;
+  --color-surface-600: #272e45;
+  --color-surface-500: #323b59;
+  --color-surface-400: #3d4870;
+  --color-surface-300: #49558a;
+  --color-accent: #00bcd4;
+  --color-accent-muted: #0097a7;
+  --color-accent-soft: #26c6da;
+  --color-bullish: #00e676;
+  --color-bearish: #ff5252;
+  --color-grid: #1f2334;
+  --color-overlay: #121725ef;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  @apply bg-surface-900 text-zinc-100 font-sans;
+}
+
+body {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(20, 23, 38, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 188, 212, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 188, 212, 0.7);
+}
+
+canvas {
+  color-scheme: dark;
+}
+
+button:focus-visible,
+a:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid #00bcd4;
+  outline-offset: 2px;
+}
